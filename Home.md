@@ -18,7 +18,6 @@ The Events API is a RESTful web service that accepts JSON post requests from aut
 * Google Calendar
 * Meetup.com
 * Twitter
-* Facebook.
 
 ### Request Types
 * createEvent
