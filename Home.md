@@ -82,6 +82,8 @@ _HTTPS/SSL Authentication_
 _HTTPS/SSL Authentication_
 
 **Parameters**
+* [Cancelled Event Description]
+* [Cancelled Event Short Description]
 * Media Site IDs
 * [array of ‘replicated events’]
     * Media Site IDs
